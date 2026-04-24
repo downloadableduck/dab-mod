@@ -1,0 +1,39 @@
+{
+	"schemaVersion": 1,
+	"id": "dab-mod",
+	"version": "${version}",
+	"name": "Dab Mod",
+	"description": "Dab on the haters like never before!",
+	"authors": [
+		"downloadableduck"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/dab-mod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.jeff.dabmod.DabMod"
+		],
+		"client": [
+			"com.jeff.dabmod.client.DabModClient",
+          "com.jeff.dabmod.client.ChatDab"
+		]
+	},
+	"mixins": [
+		"dab-mod.mixins.json",
+		{
+			"config": "dab-mod.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.18.2",
+		"minecraft": ">=26.1",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
